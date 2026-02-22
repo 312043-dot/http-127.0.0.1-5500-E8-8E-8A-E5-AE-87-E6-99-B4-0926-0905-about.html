@@ -1,0 +1,91 @@
+/* 整體容器調整 */
+.interest-container {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 0 30px;
+    font-family: "Noto Sans TC", sans-serif;
+    line-height: 1.8;
+    color: #fffcfc;
+    background-color: #fff;
+}
+
+/* 導言區域 */
+.section-intro {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.main-title {
+    font-size: 2.4rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.main-title::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 4px;
+    background: #d35400;
+    margin: 10px auto 0;
+}
+
+.summary-long {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* 興趣區段樣式 */
+.interest-section {
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px dashed #eee;
+}
+
+.interest-section:last-child {
+    border-bottom: none;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.section-header .icon {
+    font-size: 2rem;
+    margin-right: 15px;
+}
+
+.section-header h3 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.content-body p {
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #4a4a4a;
+}
+
+/* 關鍵字標籤樣式 */
+.keyword-pill {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #95a5a6;
+    font-weight: bold;
+}
+
+/* 手機版調整 */
+@media (max-width: 768px) {
+    .main-title { font-size: 1.8rem; }
+    .section-header h3 { font-size: 1.3rem; }
+    .interest-container { padding: 0 20px; }
+}

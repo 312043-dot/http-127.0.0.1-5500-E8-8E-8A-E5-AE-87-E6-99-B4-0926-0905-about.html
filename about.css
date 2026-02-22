@@ -1,0 +1,180 @@
+hr{
+    margin:  20px 0;
+}
+.box1_img img{
+    width:  100%;
+}
+.box1_txt{
+    display: flex;
+    margin: 20px;
+}
+.box1_txt p{
+    width: 50%;
+    margin-right: 20px;
+}
+.box1_txt img{
+    width: 50%;
+}
+.box{
+    display: flex;
+    flex-wrap: wrap;
+}
+.boxb{
+    background-color: aliceblue;
+    width: 46%;
+    margin: 2%;
+}
+.boxb div{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    overflow: hidden;
+    margin-top: 30px;
+    border-radius: 200px;
+}
+.boxb img{
+    width: 200%;
+    position: relative;
+}
+.boxb:nth-of-type(1) img{
+    position: relative;
+}
+.boxb:nth-of-type(2) img{
+    position: relative;
+}
+.boxb:nth-of-type(3) img{
+    position: relative;
+}
+.boxb:nth-of-type(4) img{
+    position: relative;
+}
+.boxb p{
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* --- 整體配置 --- */
+.content-wrapper {
+    padding: 20px;
+    color: #333;
+}
+
+.title-style {
+    font-size: 1.8rem;
+    color: #222;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin-bottom: 30px;
+}
+
+/* --- 關於我優化 --- */
+.about-flex {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-bottom: 50px;
+}
+
+.about-image-main {
+    flex: 1;
+}
+
+.about-image-main img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.about-text-content {
+    flex: 1.2;
+}
+
+.about-text-content p {
+    margin-bottom: 20px;
+    line-height: 9;
+    text-align: justify;
+}
+
+.secondary-image img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+/* --- 成員介紹卡片化 --- */
+.member-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.member-card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    background: #fff; /* 保持白色不使用背景色 */
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.member-avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid #f0f0f0;
+}
+
+.member-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 關鍵：確保圖片不會變形 */
+}
+
+.member-info .name {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.member-info .zodiac {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.role-tag {
+    display: inline-block;
+    padding: 3px 12px;
+    font-size: 0.75rem;
+    border: 1px solid #d35400;
+    color: #d35400;
+    border-radius: 20px;
+}
+
+/* 響應式：平板以下改為單欄 */
+@media (max-width: 768px) {
+    .about-flex {
+        flex-direction: column;
+    }
+    .about-text-content {
+        order: -1; /* 文字先出現 */
+    }
+}
+img{
+    position: relative;
+    left: -20px;
+}

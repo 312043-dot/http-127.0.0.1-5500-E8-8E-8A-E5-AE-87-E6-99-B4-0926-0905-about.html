@@ -1,0 +1,77 @@
+/* 容器與間距 */
+.profile-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: "Microsoft JhengHei", sans-serif;
+    line-height: 1.8;
+    color: #000000;
+}
+
+/* 標題樣式 */
+.section-title {
+    font-size: 2rem;
+    color: #2c3e50;
+    border-bottom: 3px solid #ff0000;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.skill-type {
+    font-size: 1.4rem;
+    color: #ffffff;
+    margin-top: 30px;
+    border-left: 5px solid #2980b9;
+    padding-left: 15px;
+}
+
+/* 列表樣式 */
+.skill-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.skill-list li {
+    margin-bottom: 12px;
+    padding: 10px;
+    background-color: #c3b0e9;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.skill-list li:hover {
+    background-color: #ffffff;
+}
+
+.skill-list strong {
+    color: #d35400;
+}
+
+/* 表格樣式 */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.info-table th, .info-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.info-table th {
+    background-color: #012448;
+    color: white;
+}
+
+.info-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* 響應式調整 */
+@media (max-width: 600px) {
+    .section-title {
+        font-size: 1.6rem;
+    }
+}
